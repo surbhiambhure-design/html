@@ -1,0 +1,10 @@
+<!-- example on p tag-->
+ <!DOCTYPE html>
+ <html lang="en">
+    <head>
+    </head>
+    <body>
+        <p> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ullam officiis, harum molestias exercitationem voluptas veniam earum possimus cum iusto illum sapiente quam fugiat nihil tenetur quos maiores dolorem, ducimus repudiandae.</p>
+        <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit. Blanditiis, quod harum cupiditate ex adipisci temporibus molestias excepturi ipsum dolorum, dolor delectus soluta rerum cum doloremque. Magnam ullam rem dicta obcaecati?</p>
+    </body>
+ </html>

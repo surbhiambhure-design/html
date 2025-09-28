@@ -1,0 +1,42 @@
+<!-- example on list tags -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>My 12th Webpage</title>
+              <link rel="icon" href="logo.png">
+    </head>
+    <body>
+        <h2>demo on ordered list(numbering)</h2>
+
+        <h3>List of Frontend Tech</h3>
+        <ol>
+      <li>HTML</li><li>CSS</li> <li>Javascript</li>
+            <li>BootStrap</li>
+        </ol>
+        <hr color="red" width="50$"> <!--it draws a line horizontally-->
+
+        <h3>List of Backend Tech</h3>
+        <ol type="A" start="52" reversed>
+            <li>SpringMVC</li> <li>ASP.net</li>  <li>PHP</li>
+            <li>Django</li> <li>NodeJS</li> <li>CGI</li>
+        </ol>
+        <hr>
+
+        <!--nested list-->
+        <ol> <!--main list-->
+            <li>Samsung
+                <ol type="i">
+                    <li>Galaxy s24</li>
+                    <li>z flod5</li>
+                    <li>z Flip5</li>
+                </ol>
+            </li>
+            <li>Vivo
+                   <ol type="a">
+                            <li>X100</li><li>V40</li>
+                            <li>Y200</li><li>T2X</li>
+                   </ol>
+            </li>
+        </ol>
+    </body>
+</html>

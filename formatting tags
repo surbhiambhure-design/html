@@ -1,0 +1,32 @@
+<!-- example on formatting tags -->
+ <!DOCTYPE html>
+ <html lang="en">
+    <head></head>
+    <body>
+        <strong>HTML</strong>
+        <b>CSS</b>
+        <em>Javascript</em>
+        <i>Bootstrap</i>
+        <br>
+        <del>AngularJS</del>
+        <s>ReactJS</s>
+        <ins>JQUERY</ins>
+        <u>Ajax</u>
+        <br>
+        H<sub>2</sub>=a<sub>2</sub> + b<sup>2</sup> -2ab
+        <br>
+        Hello <mark>World</mark>
+        <br>
+        <span>Welcome</span>
+<pre>
+      the    same     section also define that the common
+              capital  includes the existing areas designated as 
+
+
+
+              the Greater hyderabad municipal corporation under the hydrabad  lorem
+                 od the telangana state assemble. 
+
+</pre>
+    </body>
+ </html>

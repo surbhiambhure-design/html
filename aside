@@ -1,0 +1,30 @@
+<!-- example on header, nav, main, section, article, aside, footer tags -->
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <title>My 33th Webpage</title>
+	<link rel="icon" href="logo.png"> 
+  </head>
+  <body>
+    <header>
+	   place here logo, name, search box, login, date&time, cart, sm links etc...
+	</header>
+	<nav>
+	  place here menu bar design (hyperlinks)
+	</nav>
+	<main>
+		<section>
+		  place here content
+		</section>
+		<article>
+		  place here news article, blog
+		</article>
+		<aside>
+			place here ads/promos, secondary content
+		</aside>
+	</main>	
+	<footer>
+	   place here address, contact details, map, faqs, sm links, copy rights, terms&conditions ...
+	</footer>
+  </body>
+</html>

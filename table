@@ -1,0 +1,124 @@
+<!-- example on tables -->
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <title>My 18th Webpage</title>
+	<link rel="icon" href="logo.png"> 
+  </head>
+  <body>
+	<table align="center" width="720">
+	  <caption><h1 align="left">List of Mobiles</h1></caption>
+	  <tr>
+		<td>
+		  <img src="images/t3pro.webp" width="120" height="160" title="T3Pro">
+		</td>
+		<td>
+		  <h3>Vivo T3 Pro 5G (Emerald Green)</h3>
+		  <ul type="square">
+			<li>8 GB RAM | 128 GB ROM</li>
+			<li>17.2 cm (6.77 inch) Full HD+ AMOLED Display</li>
+			<li>50MP + 8MP | 16MP Front Camera</li>
+			<li>5500 mAh Battery</li>
+			<li>Snapdragon 7 Gen 3 Processor</li>
+			<li>1 Year Warranty on Handset</li>
+		  </ul>
+		</td>
+		<td>
+		  <h4>Offer price &#8377;24,999</h4>
+		  MRP: <del>&#8377;29,999</del> <br>
+		  <em>16%</em> off
+		  Free delivery
+		</td>
+	  </tr>
+	  <tr>
+		<td>
+		  <img src="images/t3lite.webp" width="120" height="160" title="T3 Lite">
+		</td>
+		<td>
+		  <h3>vivo T3 Lite 5G (Vibrant Green)</h3>
+		  <ul type="square">
+			<li>6 GB RAM | 128 GB ROM | Expandable Upto 1 TB</li>
+			<li>16.66 cm (6.56 inch) Display</li>
+			<li>50MP + 2MP | 8MP Front Camera</li>
+			<li>5000 mAh Battery</li>
+			<li>Dimensity 6300 Processor</li>
+			<li>1 Year Manufacturer Warranty</li>
+		  </ul>		  
+		</td>
+	    <td>
+		  <h4>Offer price &#8377;11,499</h4>
+		  MRP: <del>&#8377;15,499</del> <br>
+		  <em>25%</em> off<br>
+		  Free delivery		
+		</td>  
+	  </tr>
+	  <tr>
+		<td>
+		  <img src="images/pixel7.webp" width="120" height="160" title="Pixel 7 Lite">
+		</td>
+		<td>
+		  <h3>Google Pixel 7(Vibrant Green)</h3>
+		  <ul type="square">
+			<li>6 GB RAM | 128 GB ROM | Expandable Upto 1 TB</li>
+			<li>16.66 cm (6.56 inch) Display</li>
+			<li>50MP + 2MP | 8MP Front Camera</li>
+			<li>5000 mAh Battery</li>
+			<li>Dimensity 6300 Processor</li>
+			<li>1 Year Manufacturer Warranty</li>
+		  </ul>		  
+		</td>
+	    <td>
+		  <h4>Offer price &#8377;11,499</h4>
+		  MRP: <del>&#8377;15,499</del> <br>
+		  <em>25%</em> off<br>
+		  Free delivery		
+		</td>  
+	  </tr>	  
+	  <tr>
+		<td>
+		  <img src="images/t3lite.webp" width="120" height="160" title="T3 Lite">
+		</td>
+		<td>
+		  <h3>vivo T3 Lite 5G (Vibrant Green)</h3>
+		  <ul type="square">
+			<li>6 GB RAM | 128 GB ROM | Expandable Upto 1 TB</li>
+			<li>16.66 cm (6.56 inch) Display</li>
+			<li>50MP + 2MP | 8MP Front Camera</li>
+			<li>5000 mAh Battery</li>
+			<li>Dimensity 6300 Processor</li>
+			<li>1 Year Manufacturer Warranty</li>
+		  </ul>		  
+		</td>
+	    <td>
+		  <h4>Offer price &#8377;11,499</h4>
+		  MRP: <del>&#8377;15,499</del> <br>
+		  <em>25%</em> off<br>
+		  Free delivery		
+		</td>  
+	  </tr>
+	  <tr>
+		<td>
+		  <img src="images/t3lite.webp" width="120" height="160" title="T3 Lite">
+		</td>
+		<td>
+		  <h3>vivo T3 Lite 5G (Vibrant Green)</h3>
+		  <ul type="square">
+			<li>6 GB RAM | 128 GB ROM | Expandable Upto 1 TB</li>
+			<li>16.66 cm (6.56 inch) Display</li>
+			<li>50MP + 2MP | 8MP Front Camera</li>
+			<li>5000 mAh Battery</li>
+			<li>Dimensity 6300 Processor</li>
+			<li>1 Year Manufacturer Warranty</li>
+		  </ul>		  
+		</td>
+	    <td>
+		  <h4>Offer price &#8377;11,499</h4>
+		  MRP: <del>&#8377;15,499</del> <br>
+		  <em>25%</em> off<br>
+		  Free delivery		
+		</td>  
+	  </tr>	  
+ 	</table>
+
+  </body>
+</html>

@@ -1,0 +1,27 @@
+<!-- example on mark, base, output tags -->
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <title>My 32th Webpage</title>
+	<link rel="icon" href="logo.png"> 
+	<base href="https://cdn.pixabay.com/photo/2024/"/>
+  </head>
+  <body>
+	<p>
+	This program is <mark>free software</mark>; you can redistribute it and/or modify it under the terms of the GNU <mark>General Public License</mark> as published by the Free Software Foundation; either version 3 of the License, or at your option any later version.
+	</p>
+	<button onclick="op.value='button clicked'">Click here</button>
+	<br>
+	<output id="op"></output>
+	<br>
+	<button onclick="dt.value=new Date()">show date</button> <bR>
+	<output id="dt">Date</output>
+	<br>
+	<img src="05/04/01/25/white-tailed-eagle-8738135_1280.jpg" width="150">
+	<img src="03/15/17/50/dogs-8635461_1280.jpg" width="150">
+	<img src="07/08/17/54/model-8881740_1280.jpg" width="150">
+
+	
+  </body>
+</html> 
+

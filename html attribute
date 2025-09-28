@@ -1,0 +1,27 @@
+<!-- example on html attribute-->
+ <!DOCTYPE html>
+ <html lang="en"><!--optional-->
+    <head>
+        <title>My 7th webPage</title>
+            <link rel="icon" href="logo.png">
+                                       <!--specific-->
+    </head>
+    <body bgcolor="pink"><!--specific-->
+        <!--global-->
+       <h3 align="center">Royal Enfield Classic 350 </h3>
+       <p align="justify">
+         Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad possimus est quaerat dolores ducimus
+          quibusdam nesciunt, voluptatem consequuntur sit laboriosam reprehenderit minus dignissimos cumque cupiditate ipsum officiis, necessitatibus aliquam Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ratione quasi deserunt animi repudiandae. Rem atque nemo placeat sapiente maiores cum. Delectus dicta sit sequi voluptate nobis molestiae eligendi rem omnis.</h3>
+                <h2 id="hh1" onclick="alert('hey, you clicked on button')">click here</h2>
+                <!--
+                onclick, ondblclick,onsubmit,oncopy,onpaste,
+                oncut,oninput,onchange,onmouseoverder,onmouseout-->
+
+                <h2 id="hh2" onmouseover="hh2.innerText='civil'" onmouseout="hh2.innerText='surbhi'">surbhi</h2>
+
+                <h2 id="hh3" onmouseover="hh3.style.fontsize='36px'" onmouseout="hh3.style.fontsize='26px'">SurbhiAmbhure</h2>
+
+                <h2 id="hh4" onmouseover="hh4.style.color='blue'" onmouseout="hh4.style.color='red'">Hello world</h2>
+    
+    </body>
+ </html>

@@ -1,0 +1,12 @@
+<!-- example on title $ link tags -->
+ <!DOCTYPE html>
+ <html lang="en">
+    <head>
+        <title>Hmoe page</title>
+             <link rel="icon" href="https://encrypted-tbn0.gstatic.com/images?
+             q=tbn: ANd9GcQYN4scLAOk6dmfi,j ">
+    </head>
+    <body>
+        <h2>demo on setting web page tittle $ icon</h2>
+    </body>
+ </html>

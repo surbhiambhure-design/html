@@ -1,0 +1,25 @@
+<!--example on div tag -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>My 14th Webpage</title>
+         <link rel="icon" href="logo.png">
+    </head>
+    <body>
+        <div>
+            <h1>Samsung</h1>
+            <h2>LG</h2>
+            <h2>Sony</h2>
+        </div>
+        <hr>
+        <div> 
+              <ul>
+                <li>Red</li><li>Yellow</li> <li>Black</li>
+                <li>Blue</li>
+              </ul>
+        </div>
+
+
+        
+    </body>
+</html>

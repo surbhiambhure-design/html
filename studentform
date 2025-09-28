@@ -1,0 +1,63 @@
+<!-- example on designing student registration form -->
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <title>My 29th Webpage</title>
+	<link rel="icon" href="logo.png"> 
+	<style>
+	
+	
+	</style>
+  </head>
+  <body>
+	<!-- main container -->
+	<div>
+	  <div align="center">
+	    <h2>Registration Form</h2>
+	  </div>
+	  <div>
+		<label for="fullName">Fullname</label> <span>*</span>
+		<br>
+		<input type="text" id="fullName" name="fullName" required>		
+	  </div>
+	  <div>
+	    <label for="em">EmailId</label> <span>*</span> 
+		<br>
+		<input type="email" id="em" name="em" required>
+	  </div>
+	  <div>
+	    <label for="phone">Contact Number</label> 
+		<span>*</span> <br>
+		<input type="text" id="phone" name="phone" required maxlength="10">
+	  </div>
+	  <div>
+	    <label for="dob">Date of Birth</label> <br>
+		<input type="date" id="dob" name="dob" min="1990-01-01" max="2010-12-31">
+	  </div>
+	  <div>
+	    <label>Gender:</label> <br>
+		<input type="radio" id="g1" name="gen" value="m" checked><label>Male</label> &nbsp; 
+		<input type="radio" id="g2" name="gen" value="f"> <label>Female</label> &nbsp; 
+		<input type="text" id="g3" name="gen" value="o"> <label>Others</label>
+	  </div>
+	  <div>
+	    <label for="course">Which Course?</label><br>
+		<select id="course" name="course">
+		  
+		  <option value="c">C Programme</option>
+		  
+		</select>
+		
+	  
+	  </div>
+	  
+	  
+		
+		
+		
+	  
+	
+	</div>
+  </body>
+</html> 
+

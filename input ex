@@ -1,0 +1,21 @@
+<!-- example on "input" tag -->
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <title>My 20th Webpage</title>
+	<link rel="icon" href="logo.png"> 
+  </head>
+  <body>
+	<h3>demo on password fields</h3>
+    <label for="pw">enter password</label>
+	<input type="password" id="pw">
+    <br>
+	<label for="cp">enter card pin</label>
+	<input type="password" id="cp" maxlength="4">
+	
+	<h3>demo on number fields</h3>
+	<input type="number">
+	<br>
+	<input type="number" min="0" max="500" step="5">
+  </body>
+</html>

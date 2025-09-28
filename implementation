@@ -1,0 +1,12 @@
+<!-- examplle on implementation -->
+ <!DOCTYPE html>
+ <html lang="en">
+    <head></head>
+    <body>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur, quibusdam doloremque? Molestiae perspiciatis odit eligendi, possimus, distinctio nihil mollitia cumque rerum suscipit dolorum quae <mark> excepturi impedit ipsam asperiores</mark> dolore?</p>
+        <h1><u><em> Surbhi ambhure</em></u></h1>
+
+        <h3> Samsung z fold5</h3>
+        offer price <strong>$#8377;80000</strong>,MRP:<del>$#8377;100000</del>$nbsp;<mark>20%</mark>discount
+    </body>
+ </html>

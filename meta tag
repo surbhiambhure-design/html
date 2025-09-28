@@ -1,0 +1,18 @@
+<!-- example on meta tag -->
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <title>My 37th Webpage</title>
+	<link rel="icon" href="logo.png"> 
+	<!-- info to browser -->
+	<meta charset="UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.1">
+	<!-- info to SEO -->
+	<meta name="keywords" content="HTML, CSS, JavaScript, web site, static webpage, dynamic webpage, frontend, client">
+	<meta name="description" content="text">
+  </head>
+  <body>
+	<h2>demo on meta data</h2>		
+	<h1>html,css ,js tutorial</h1>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+<!-- example on fieldset $ legend tags -->
+ <!DOCTYPE hmtl>
+ <html lang="en">
+    <head>
+        <title>My 13th Webpage</title>
+             <link rel="icon" href="logo.png">
+    </head>
+    <body> 
+        <fieldset>
+               <legend>List of Colors</legend>
+               <ul>
+                   <li>Red</li> <li>Green</li><li>Yellow</li>
+               </ul>
+               <h3>Hello World</h3>
+               <p> you should have received a copy of the GNU General public liecence along with this program.
+</p>
+               <fieldset>
+                       <legend>AAAAAAAA</legend>
+               </fieldset>
+        </fieldset>
+    
+    </body>
+ </html>

@@ -1,0 +1,22 @@
+<!-- example on "input" tag -->
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <title>My 21th Webpage</title>
+	<link rel="icon" href="logo.png"> 
+  </head>
+  <body>
+	<h3>demo on reset button</h3>
+    <form>
+		<input type="text"> <br>
+		<input type="password"> <br>
+		<input type="number"> <Br>
+		<input type="reset" value="Reset All">		
+	</form>	
+	  <input type="text">	  
+	
+  </body>
+</html>
+
+ 
+ 

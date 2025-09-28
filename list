@@ -1,0 +1,35 @@
+<!-- example on list tags -->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>My 12th Webpage</title>
+             <link rel="icon" href="logo.png">
+    </head>
+    <body>
+        <h2>demo on unordered list(buletting)</h2>
+
+        <h3>List of Frontend Tech</h3>
+        <ul type="square">
+      <li>HTML</li><li>CSS</li> <li>Javascript</li>
+            <li>BootStrap</li>
+        </ul>
+        <hr color="red" width="50%">
+
+        <!--nested list-->
+        <ul> <!--main list-->
+            <li>Samsung
+                    <ul type="i">
+                            <li>Galaxy S24</li>
+                            <li>Z Flod5</li>
+                            <li>Z Flip5</li>
+                    </ul>
+            </li>
+            <li>Vivo
+                <ul type="a">
+                        <li>X100</li> <li>V40</li>
+                        <li>Y200</li> <li>T2X</li>
+                </ul>
+            </li>
+        </ul>
+    </body>
+</html>

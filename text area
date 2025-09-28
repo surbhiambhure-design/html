@@ -1,0 +1,17 @@
+<!-- example on "textarea" tag -->
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <title>My 27th Webpage</title>
+	<link rel="icon" href="logo.png"> 
+  </head>
+  <body>
+	<h3>demo on multi-line text box</h3>
+	<label>Comment</label> <br>
+	<textarea id="c" name="c"></textarea> 
+	<br>
+	<label>Full Address</label> <Br>
+	<textarea id="a" name="a" rows="6" cols="50"></textarea>
+
+  </body>
+</html> 

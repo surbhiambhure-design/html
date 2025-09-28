@@ -1,0 +1,21 @@
+<!-- example on br tag $special chars -->
+ <!DOCTYPE html>
+ <html lang="en">
+    <head></head>
+    <body>
+    Apple<br>
+    Mango<br/><br/><br/><br/>
+    Orange<br/>
+    Frontend$nbsp;nbsp;$nbsp;Tech<br>
+    Surbhi   $nbsp;  $nbsp; $nbsp;  Ambhure<br/>
+    100$<br>   100$euro;<br>     100$pound;<br>
+    100$yen;<br>
+    Intel1$copy;  core$trade; I9$reg; processor<br>
+    $frac12; $frac34;  $fracs13; <Br> 100$divide;33<bR>
+    $plusm;25<br>
+    $#8377;1000<br>
+    $#8888; $#9876; $#8855;$#6677; $#9944;<br>
+    $#128521; $#128531; $#138889;  $#128601;
+    $#138222; $#138456; $#138889;  $#138889;
+    </body>
+</html>    

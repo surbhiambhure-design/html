@@ -1,0 +1,23 @@
+<!-- example on select & option  tags -->
+<!DOCTYPE html>
+<html lang="en"> 
+  <head>
+    <title>My 28th Webpage</title>
+	<link rel="icon" href="logo.png"> 
+  </head>
+  <body>
+	<h3>demo on dropdown control</h3>
+	
+	<label>Choose Color</label>
+	<select> <!-- multiple size="6" -->
+		 <option value="y">Yellow</option>
+		 <option value="r">Red</option>		 
+		 <option value="b" selected>Black</option>
+		 <option value="g">Green</option>
+		 <option value="blue">Blue</option>
+		 <option value="c">Cyan</option>		 
+	</select>	
+
+  </body>
+</html> 
+
